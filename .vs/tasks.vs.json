@@ -1,0 +1,15 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "tarea-main",
+      "appliesTo": "Actividad 2/main.cpp",
+      "type": "launch"
+    },
+    {
+      "taskLabel": "tarea-main",
+      "appliesTo": "Actividad 2/main.cpp",
+      "type": "launch"
+    }
+  ]
+}

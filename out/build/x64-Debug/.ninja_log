@@ -1,0 +1,9 @@
+# ninja log v5
+2	82	0	C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Debug/CMakeFiles/cmake.verify_globs	3bf908e08e548dff
+5	1886	7846673690746306	Actividad 2/CMakeFiles/CINE.dir/Codigo/CPP/cliente.cpp.obj	7b23be6584b1531d
+22	1777	7846673689396334	Actividad 2/CMakeFiles/CINE.dir/Codigo/CPP/pelicula.cpp.obj	7c52aa816a984129
+1	1849	7846673690316318	Actividad 2/CMakeFiles/CINE.dir/Codigo/CPP/cine.cpp.obj	dbcb6a5467fca417
+17	1786	7846673689536323	Actividad 2/CMakeFiles/CINE.dir/Codigo/CPP/sala.cpp.obj	d3e7c7654a46599b
+28	2037	7846673692256265	Actividad 2/CMakeFiles/CINE.dir/Codigo/CPP/menu.cpp.obj	4f7a1dd75756a584
+11	1994	7846673691816285	Actividad 2/CMakeFiles/CINE.dir/Codigo/main.cpp.obj	53728c2a3e885e35
+2037	2491	7846673696556288	Actividad 2/CINE.exe	3aba9b8bc389d00b

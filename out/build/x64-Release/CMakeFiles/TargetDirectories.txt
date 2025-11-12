@@ -1,0 +1,5 @@
+C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Release/CMakeFiles/edit_cache.dir
+C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Release/CMakeFiles/rebuild_cache.dir
+C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Release/Actividad 2/CMakeFiles/edit_cache.dir
+C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Release/Actividad 2/CMakeFiles/CINE.dir
+C:/Users/gatob/Documents/AyudaGithub/Cinegod/out/build/x64-Release/Actividad 2/CMakeFiles/rebuild_cache.dir
